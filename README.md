@@ -31,23 +31,23 @@ Built using Python, SQL, Excel and Power BI, this project follows a complete dat
 - **Statistics** — Trend analysis, correlation and customer behaviour analysis.
 - **Git & GitHub** — Version control, collaboration and project documentation.
 
-## 📁 Project Structure
+##  Project Structure
 
-MarketPulse-Analytics/
-│
-├── data/
-├── excel/
-├── notebooks/
-├── src/
-├── sql/
-├── powerbi/
-├── reports/
-├── docs/
-├── tests/
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
+##  Project Structure
+
+    MarketPulse-Analytics/
+    ├── data/
+    ├── excel/
+    ├── notebooks/
+    ├── src/
+    ├── sql/
+    ├── powerbi/
+    ├── reports/
+    ├── docs/
+    ├── tests/
+    ├── README.md
+    ├── requirements.txt
+    └── .gitignore
 
 ##  Planned Analytics Modules
 
