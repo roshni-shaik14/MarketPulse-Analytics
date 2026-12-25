@@ -34,6 +34,7 @@ Built using Python, SQL, Excel and Power BI, this project follows a complete dat
 ## 📁 Project Structure
 
 MarketPulse-Analytics/
+│
 ├── data/
 ├── excel/
 ├── notebooks/
@@ -43,10 +44,10 @@ MarketPulse-Analytics/
 ├── reports/
 ├── docs/
 ├── tests/
+│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
 
 ##  Planned Analytics Modules
 
